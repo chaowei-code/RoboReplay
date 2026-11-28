@@ -1,0 +1,5 @@
+# Tested in the existing GMR environment. Install alongside requirements.txt.
+mujoco==3.6.0
+mink==1.1.0
+qpsolvers[daqp]==4.11.0
+imageio[ffmpeg]

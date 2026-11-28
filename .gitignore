@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv*/
+.pytest_cache/
+data/
+outputs/
+*.npz
+*.npy
+*.parquet
+*.mp4
+.env*
+.DS_Store
